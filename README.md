@@ -1,62 +1,37 @@
-# Jim Nelin
+# Hi, I'm Jim 👋
 
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3500&pause=2200&color=00D4FF&center=true&vCenter=true&width=780&lines=Senior+Full-Stack+%26+Infrastructure+Engineer;Linux+%7C+Kubernetes+%7C+IoT+%7C+AI%2FML;Bridging+Infra+and+Modern+Frontend+" alt="Typing SVG" /></div>
+**Systems & network engineer in Stockholm.** I've done 15+ years of hosting, datacenters, networks and security, and I still write the code that runs on top of them. I like building my own tools.
 
+### 🔧 Now
 
+- **Third line Network & Systems Engineer at [Inleed](https://inleed.com)**, a Swedish hosting provider and ISP. I'm the escalation point for everything from core routing down to a single customer's web server: backbone and BGP, DDoS response, the KVM VPS platform, and security response when new CVEs land.
 
-## 👋 Who is Jim?
+### 🗂️ What I build
 
-Over 10 years building and breaking things in IT. Begun as a backend developer in PHP; jumped deep in networking and Linux systems, led infrastructure projects at scale, shipped IoT/security solutions, dabbled in early crypto and tons of various smaller side projects. Now bridging that foundation to modern full-stack work: React, Next.js, TypeScript, performant frontends, while still loving the ops side - VMs, Docker, Kubernetes, automation and high-availability setups.
+- **Network tooling:** near-realtime traffic and flow analytics, DDoS detection, and transit steering
+- **Platform automation:** VM storage migrations, backup systems, and fleet-wide rollouts done in stages with canaries
+- **Security tooling:** CVE triage across a fleet, eBPF policies that block exploits live, and blocklists
+- **Small, sharp tools:** scrapers, local-LLM pipelines, and automation that replaces something I'd otherwise have to buy
+- **Demos:** 8-bit productions as single-file HTML, with canvas graphics and WebAudio chiptune
 
-On my spare time i play with home automation, varius AI experiments and occasional hardware projects.
+### 📜 Before
 
-I like solving hard problems cleanly, whether it's wrangling networks, optimizing stacks, or making UIs feel effortless.
+- **Networks & infrastructure:** Northvolt (industrial networks), eCiceron (embedded/IoT security and incident response), Portlane and Adminor (datacenter, Cisco, hosting)
+- **Own business:** *Jine*, which did hosting, domains, DNS and development from 2009 to 2014. I also built ArchDNS, a free managed DNS service, and co-founded an early Bitcoin services company.
+- **Emocore.se:** co-founded in 2008, one of Sweden's largest communities for alternative music
+- **Teaching & community:** taught Interaction Design at Nackademin and co-founded [Stockholm Makerspace](https://github.com/makerspace)
+- **Certifications:** RIPE NCC LIR & Database training, Hurricane Electric IPv6 Sage
+- **Frontend:** completed Lexicon's intensive frontend program (TypeScript, React, Next.js), 2025-2026
 
-Open to interesting challenges in infrastructure, full-stack, IoT, or AI integration. 
+### 🛠️ Toolbox
 
-## 🛠️ Tech Stack & Skills
+- **Systems:** Linux (RHEL, Rocky, Debian, CloudLinux) · KVM/libvirt · Proxmox · LVM · ZFS · Docker
+- **Network:** BGP · IS-IS · Juniper JunOS · Cisco NX-OS/IOS · MikroTik · OpenWrt
+- **Hosting & mail:** nginx · Apache · LiteSpeed · Exim · Dovecot · DirectAdmin
+- **Observability & security:** Prometheus · FastNetMon · ClickHouse · Wazuh · Tetragon/eBPF · incident response
+- **Code:** Bash · TypeScript · React · Next.js · Python · PHP · HTML canvas/WebAudio
+- **AI:** Ollama · LM Studio · Claude in CI · agent handoffs
 
-### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### 📫 Contact
 
-### Infrastructure & Systems
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-
-### Networking & Security
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![OpenWRT](https://img.shields.io/badge/OpenWRT-00ADD8?style=for-the-badge&logo=openwrt&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-### AI & Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Tools & Others
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-
-
-
-
-## 🤝 Connect with Me
-
-<a href="https://jimnelin.com" target="_blank"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Website" /></a> 
-<a href="https://linkedin.com/in/jimnelin" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/JimNelin" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-<a href="mailto:jim@jine.se"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+[jimnelin.com](https://jimnelin.com) · [LinkedIn](https://linkedin.com/in/jimnelin) · [X](https://x.com/JimNelin) · [jim@jine.se](mailto:jim@jine.se)
